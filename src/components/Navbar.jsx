@@ -4,12 +4,14 @@ import { ShoppingCart, Heart, Search, User } from "lucide-react";
 
 function Navbar() {
   return (
-    <nav className="bg-amber-280 shadow-sm px-8 py-4">
+    
+<nav className="sticky top-0 z-50 w-full bg-slate-900/95 backdrop-blur border-b border-slate-800 shadow-lg px-8 py-4">
+       <div className="max-w-7xl mx-auto flex items-center justify-between">
 
-      <div className="max-w-7xl mx-auto flex items-center justify-between">
-
-        <Link to="/" className="text-2xl font-bold text-blue-600">
-          ShopEase.
+   
+        <Link to="/" className="text-2xl font-bold text-white">
+          Shop<span className="text-blue-400">Ease</span>
+          <span className="text-amber-400"></span>
         </Link>
 
      
@@ -26,15 +28,15 @@ function Navbar() {
        
         <div className="flex items-center gap-6">
 
-          <Link to="/products" className="text-gray-700 hover:text-blue-600">
+          <Link to="/products" className="text-white hover:text-blue-600">
             Products
           </Link>
 
-          <Link to="/wishlist" className="text-gray-700 hover:text-blue-600">
+          <Link to="/wishlist" className="text-white hover:text-blue-600">
             <Heart size={22} />
           </Link>
 
-          <Link to="/cart" className="text-gray-700 hover:text-blue-600">
+          <Link to="/cart" className="text-white hover:text-blue-600">
             <ShoppingCart size={22} />
           </Link>
 

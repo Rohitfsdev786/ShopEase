@@ -1,5 +1,5 @@
 function Products() {
-  return <h1>Welcome to ShopEase</h1>;
+  return <h1>Welcome to Product page</h1>;
 }
 
 export default Products;
